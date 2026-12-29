@@ -1,0 +1,51 @@
+.default-layout {
+  @apply min-h-screen flex flex-col;
+}
+
+.app-brand {
+  @apply inline-flex items-center gap-2.5 text-2xl font-black text-text;
+}
+
+.layout-header {
+  @apply sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-solid border-brand-mist;
+
+  .header-container {
+    @apply max-w-content mx-auto px-5 py-3 flex items-center justify-between gap-5;
+  }
+
+  a {
+    @apply no-underline;
+  }
+
+  .header-nav {
+    @apply hidden lg:flex items-center gap-7 ml-auto;
+
+    a {
+      @apply text-text-body font-bold hover:text-brand transition-colors;
+    }
+  }
+
+  .mobile-toggle-btn {
+    @apply lg:hidden w-12 h-12 rounded-full bg-brand-mist text-brand border-none cursor-pointer text-xl;
+  }
+}
+
+.layout-footer {
+  @apply bg-white border-t border-solid border-brand-mist text-text-body;
+
+  .footer-container {
+    @apply max-w-content mx-auto px-5 py-10 flex flex-wrap items-center justify-between gap-6;
+  }
+
+  .footer-links {
+    @apply flex flex-wrap gap-x-6 gap-y-2;
+  }
+
+  a {
+    @apply text-text-body font-semibold hover:text-brand;
+  }
+
+  small {
+    @apply w-full text-sm;
+  }
+}

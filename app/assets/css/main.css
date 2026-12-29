@@ -1,0 +1,15 @@
+/*
+ * El reset de Tailwind va en su propia capa, antes de la de PrimeVue: sin capa,
+ * el CSS sin capa siempre gana, y el preflight (`button { padding: 0 }`) les
+ * borraba el estilo a las pestañas, al calendario y a los selectores.
+ */
+@layer tailwind-base, primevue, tailwind-utilities;
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}

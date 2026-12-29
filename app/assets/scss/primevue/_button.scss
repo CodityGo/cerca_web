@@ -1,0 +1,43 @@
+.app-button {
+  @apply rounded-2xl px-6 min-h-btn font-extrabold text-lg inline-flex items-center justify-center gap-2 transition-colors duration-200 cursor-pointer no-underline border-2 border-solid disabled:opacity-60;
+
+  &.is-small {
+    @apply text-base px-5 min-h-11;
+  }
+
+  &.primary {
+    @apply bg-brand text-white border-brand hover:bg-brand-strong hover:border-brand-strong;
+  }
+
+  &.bordered {
+    @apply bg-white text-brand-ink border-brand-haze hover:border-brand;
+  }
+
+  &.light {
+    @apply bg-white text-electric border-white hover:bg-brand-snow;
+  }
+
+  &.transparent {
+    @apply bg-transparent text-brand border-transparent px-0 text-base hover:text-brand-strong;
+  }
+
+  &.store {
+    @apply bg-brand-ink text-white border-brand-ink px-5 justify-start text-left hover:bg-brand-night;
+
+    i {
+      @apply text-2xl;
+    }
+
+    .store-caption {
+      @apply block text-xs font-semibold opacity-80 leading-tight;
+    }
+
+    .store-name {
+      @apply block text-lg leading-tight;
+    }
+
+    &.is-disabled {
+      @apply bg-white text-text-body border-brand-haze cursor-default;
+    }
+  }
+}

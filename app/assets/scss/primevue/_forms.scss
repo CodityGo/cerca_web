@@ -1,0 +1,29 @@
+.general-input.contact-form {
+  @apply flex flex-col gap-1.5;
+
+  label {
+    @apply font-extrabold text-sm;
+  }
+
+  .p-inputtext,
+  .p-textarea {
+    @apply w-full bg-white text-text text-base rounded-2xl border border-solid border-brand-haze px-4 py-3;
+
+    &:enabled:focus {
+      @apply border-brand;
+    }
+
+    &.p-invalid {
+      @apply border-red-600;
+    }
+  }
+
+  .field-error {
+    @apply text-sm text-red-700 font-semibold;
+  }
+}
+
+// Fuera de la vista pero en el formulario: solo un robot lo llena.
+.honeypot {
+  @apply absolute w-px h-px overflow-hidden opacity-0 pointer-events-none;
+}

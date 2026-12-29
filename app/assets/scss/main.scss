@@ -1,0 +1,60 @@
+@use 'primevue/button';
+@use 'primevue/forms';
+@use 'primevue/drawer';
+@use 'layout/default';
+@use 'components/landing';
+@use 'components/legal';
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  background-color: $color-brand-snow;
+  color: $color-text;
+  font-family: 'Nunito Variable', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  // Mientras llega la fuente, el nombre del ícono no puede empujar el texto.
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  font-feature-settings: 'liga';
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid $color-brand;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,33 @@
+// Paleta de Cerca: la misma del diseño del app.
+
+// Marca
+$color-brand-night: #12182b;
+$color-brand-deep: #1f3566;
+$color-brand-ink: #1b1d26;
+$color-brand-strong: #2e4f96;
+$color-brand: #3b63b8;
+$color-brand-soft: #5079c9;
+$color-brand-haze: #c3d3f0;
+$color-brand-mist: #e6ecf8;
+$color-brand-snow: #f6f6f9;
+$color-electric: #6e4bb0;
+
+// Monedas y premios
+$color-gold: #d9773a;
+$color-gold-hover: #e68d55;
+$color-gold-deep: #a8531f;
+$color-mint: #2f8a57;
+
+// Texto
+$color-text: #1b1d26;
+$color-text-body: #646979;
+$color-white: #ffffff;
+
+:root,
+:host {
+  --color-brand: #{$color-brand};
+  --color-brand-deep: #{$color-brand-deep};
+  --color-electric: #{$color-electric};
+  --color-gold: #{$color-gold};
+  --color-text: #{$color-text};
+}

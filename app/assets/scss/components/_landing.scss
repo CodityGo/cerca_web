@@ -1,0 +1,248 @@
+.section-inner {
+  @apply max-w-content mx-auto px-5;
+}
+
+.landing-section {
+  @apply py-14 md:py-24;
+
+  &.is-white {
+    @apply bg-white;
+  }
+}
+
+.section-title {
+  @apply text-section-mobile md:text-section font-black;
+}
+
+.section-lead {
+  @apply mt-3 text-lg text-text-body max-w-lead;
+}
+
+.landing-hero {
+  @apply bg-brand-mist py-14 md:py-20 overflow-hidden;
+
+  h1 {
+    @apply text-hero-mobile md:text-hero font-black;
+  }
+
+  .hero-lead {
+    @apply text-xl text-text-body max-w-lead;
+  }
+
+  .hero-grid {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-14 items-center;
+  }
+}
+
+// La promesa hecha imagen: tú eliges a la persona y tú tienes el código.
+.hero-demo {
+  @apply relative m-0 w-phone max-w-full mx-auto pb-32;
+
+  small {
+    @apply block text-sm text-text-body;
+  }
+
+  .demo-phone {
+    @apply bg-white rounded-card p-5 flex flex-col gap-3 shadow-shot-dark;
+  }
+
+  .demo-request {
+    @apply flex items-center gap-3;
+  }
+
+  .demo-icon {
+    @apply w-12 h-12 rounded-2xl bg-brand text-white text-2xl flex items-center justify-center;
+  }
+
+  .demo-label {
+    @apply text-sm font-extrabold mt-2;
+  }
+
+  .demo-offer {
+    @apply flex items-center gap-3 p-3 rounded-2xl border-2 border-solid border-brand-mist;
+
+    &.is-chosen {
+      @apply border-brand;
+    }
+
+    small .material-symbols-rounded {
+      @apply text-brand align-text-bottom;
+    }
+  }
+
+  .demo-avatar {
+    @apply w-11 h-11 rounded-full bg-electric text-white font-black flex items-center justify-center;
+  }
+
+  .is-chosen .demo-avatar {
+    @apply bg-gold;
+  }
+
+  .demo-check {
+    @apply text-brand text-3xl;
+  }
+
+  .demo-choose {
+    @apply text-brand font-extrabold text-sm;
+  }
+
+  .demo-code {
+    @apply absolute bottom-0 right-0 md:-right-16 bg-brand-night text-white rounded-card p-5 flex flex-col gap-2 shadow-shot-dark font-bold;
+
+    small {
+      @apply text-white/75 font-semibold;
+    }
+  }
+
+  .demo-digits {
+    @apply flex gap-2;
+
+    b {
+      @apply w-12 h-14 rounded-xl bg-white text-text text-2xl font-black flex items-center justify-center;
+    }
+  }
+}
+
+.services-list {
+  @apply list-none p-0 m-0 mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4;
+
+  li {
+    @apply bg-white rounded-card p-5 flex flex-col gap-4 border border-solid border-brand-mist;
+  }
+
+  img {
+    @apply w-full h-40 object-cover rounded-2xl;
+  }
+
+  .service-icon {
+    @apply w-14 h-14 rounded-2xl flex items-center justify-center text-3xl;
+    background: var(--tone-soft);
+    color: var(--tone);
+  }
+
+  h3 {
+    @apply text-xl font-extrabold;
+  }
+
+  p {
+    @apply text-text-body;
+  }
+
+  .service-price {
+    @apply mt-auto font-extrabold;
+  }
+}
+
+.banners-list {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.landing-banner {
+  @apply rounded-card p-6 text-white no-underline flex items-center justify-between gap-4 overflow-hidden;
+  background: var(--tone);
+
+  strong {
+    @apply text-xl font-extrabold;
+  }
+
+  .material-symbols-rounded {
+    @apply text-6xl shrink-0;
+    color: var(--tone-mid);
+  }
+
+  img {
+    @apply w-full h-auto rounded-xl;
+  }
+}
+
+.steps-list {
+  @apply list-none p-0 m-0 mt-10 grid grid-cols-1 md:grid-cols-3 gap-8;
+
+  .step-number {
+    @apply w-12 h-12 rounded-full text-white text-xl font-black flex items-center justify-center mb-4;
+    background: var(--tone);
+  }
+
+  h3 {
+    @apply text-xl font-extrabold mb-1;
+  }
+
+  p {
+    @apply text-text-body text-lg;
+  }
+}
+
+.benefits-grid,
+.faq-grid,
+.contact-grid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-10;
+}
+
+.benefits-list,
+.pro-list {
+  @apply list-none p-0 m-0 flex flex-col gap-6;
+
+  li {
+    @apply flex gap-4;
+  }
+
+  .material-symbols-rounded {
+    @apply text-4xl shrink-0;
+  }
+
+  h3 {
+    @apply text-xl font-extrabold;
+  }
+}
+
+.benefits-list {
+  .material-symbols-rounded {
+    color: var(--tone);
+  }
+
+  p {
+    @apply text-text-body text-lg;
+  }
+}
+
+// Violeta es el color del rol profesional en toda la plataforma.
+.pro-panel {
+  @apply bg-electric text-white rounded-card p-7 md:p-14 grid grid-cols-1 lg:grid-cols-2 gap-10;
+
+  .section-lead,
+  p {
+    @apply text-white/90;
+  }
+}
+
+.faq-list details {
+  @apply border-b border-solid border-brand-mist py-4;
+
+  summary {
+    @apply cursor-pointer text-lg font-extrabold;
+  }
+
+  p {
+    @apply mt-2 text-text-body text-lg;
+  }
+}
+
+.download-panel {
+  @apply flex flex-wrap items-center justify-between gap-8;
+}
+
+.contact-channels {
+  @apply list-none p-0 m-0 flex flex-col gap-3 text-lg;
+
+  a {
+    @apply text-text font-bold ml-2;
+  }
+
+  i {
+    @apply text-brand;
+  }
+}
+
+.contact-card {
+  @apply relative bg-white rounded-card border border-solid border-brand-mist p-6 md:p-8 flex flex-col gap-4;
+}

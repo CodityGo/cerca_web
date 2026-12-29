@@ -1,0 +1,9 @@
+.general-drawer.mobile-menu {
+  .drawer-nav-list {
+    @apply list-none p-0 m-0;
+
+    a {
+      @apply block py-3 text-3xl font-extrabold text-text no-underline;
+    }
+  }
+}

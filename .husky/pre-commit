@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+unset ELECTRON_RUN_AS_NODE
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+# En caso de emergencia, permitir omitir validaciones con FORCE=1 o SKIP_VERIFY=1
+if [ "$FORCE" = "1" ] || [ "$FORCE" = "true" ] || [ "$SKIP_VERIFY" = "1" ]; then
+  echo "⚠️  Modo emergencia (FORCE): omitiendo validaciones de pre-commit."
+  exit 0
+fi
+
+npm run lint
